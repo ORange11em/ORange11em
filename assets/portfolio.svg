@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 48" width="202" height="48" role="img" aria-labelledby="title">
+  <title id="title">View portfolio</title>
+  <style>
+    .arrow {animation:nudge 1.6s ease-in-out 2}
+    .ring {transform-origin:26px 24px;animation:spin 3s cubic-bezier(.17,.84,.3,1) 1}
+    @keyframes spin {from{transform:rotate(-205deg)}to{transform:rotate(0deg)}}
+    @keyframes nudge {0%,50%,100%{transform:translate(0)}70%{transform:translate(3px,-3px)}}
+    @media (prefers-reduced-motion:reduce){.arrow,.ring{animation:none}}
+    @media (prefers-color-scheme:dark){.bg{fill:#f9f8f3}.ink{color:#181817}}
+  </style>
+  <rect class="bg" width="202" height="48" rx="24" fill="#191916"/>
+  <g class="ring" stroke="#ff611e" stroke-width="6" stroke-dasharray="2.35 1.005" fill="none"><circle cx="26" cy="24" r="8"/></g>
+  <g class="ink" color="#fff">
+    <text x="47" y="29.4" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="currentColor">View portfolio</text>
+    <path class="arrow" d="M165 30l12-12m-11 0h11v11" stroke="currentColor" stroke-width="1.85" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
