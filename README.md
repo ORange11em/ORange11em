@@ -23,18 +23,24 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 [Try the motion demo](https://orange11em.github.io/#premium-frontend) · [GitHub repository](https://github.com/ORange11em/premium-frontend)
 
 <p align="center">
-  <a href="https://github.com/ORange11em/inpatient-report-showcase"><img width="32%" src="assets/inpatient.webp" alt="Inpatient Reporting — Healthcare web app"></a>
-  <a href="https://github.com/ORange11em/New-Hand-Sign-Translator-TH-"><img width="32%" src="assets/handvox.webp" alt="HandVox — Thai sign recognition"></a>
-  <a href="https://github.com/ORange11em/FEOC-Thai-ResourcePack"><img width="32%" src="assets/feoc.webp" alt="FEOC Thai — Game localization"></a>
+  <a href="https://github.com/ORange11em/-Income-and-expenditure-system"><img width="49%" src="assets/ledger.png" alt="IT Ledger — Income and expense tracker with fictional entries"></a>
+  <a href="https://github.com/ORange11em/New-Hand-Sign-Translator-TH-"><img width="49%" src="assets/handvox.webp" alt="HandVox — Thai sign recognition"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ORange11em/FEOC-Thai-ResourcePack"><img width="49%" src="assets/feoc.webp" alt="FEOC Thai — Game localization"></a>
+  <a href="https://github.com/ORange11em/inpatient-report-showcase"><img width="49%" src="assets/inpatient.webp" alt="Inpatient Reporting — Healthcare web app"></a>
 </p>
 
+[IT Ledger screenshots](https://orange11em.github.io/#it-ledger) show the running prototype with 12 fictional transactions.
+
 <details>
-<summary><strong>ภาษาไทย · รู้จักผลงานทั้งสี่ชิ้น</strong></summary>
+<summary><strong>ภาษาไทย · รู้จักผลงานทั้งห้าชิ้น</strong></summary>
 
 - [Premium Frontend](https://orange11em.github.io/#premium-frontend) สกิลสำหรับ AI ที่ฉันใช้ช่วยออกแบบและทดสอบเว็บพอร์ตนี้ มีตัวอย่างที่ปรับค่าได้ 48 แบบ พร้อมคำศัพท์ภาษาอังกฤษและคำอธิบายไทย
-- [Inpatient Reporting](https://github.com/ORange11em/inpatient-report-showcase) ช่วยทีมโรงพยาบาลบันทึกยอดรายเวร ตรวจทาน และออกรายงาน ภาพสาธิตใช้ข้อมูลสมมติทั้งหมด
+- [IT Ledger](https://github.com/ORange11em/-Income-and-expenditure-system) ต้นแบบระบบบันทึกรายรับ–รายจ่ายของแผนก IT ดูกราฟแยกหมวดหมู่ ค้นหารายการ และส่งออก CSV ได้ [ดูภาพโปรแกรมจริงที่ใช้ข้อมูลสมมติ](https://orange11em.github.io/#it-ledger)
 - [HandVox](https://github.com/ORange11em/New-Hand-Sign-Translator-TH-) ต้นแบบรู้จำภาษามือไทย 17 ท่าผ่านเว็บแคม นำคำที่ได้มาแก้ไข เรียงเป็นประโยค และฟังเสียงอ่านได้
 - [FEOC Thai](https://github.com/ORange11em/FEOC-Thai-ResourcePack) ชุดแปลภาษาไทยสำหรับม็อดแพ็ก Forbidden Engine of Conquest บน Minecraft
+- [Inpatient Reporting](https://github.com/ORange11em/inpatient-report-showcase) ช่วยทีมโรงพยาบาลบันทึกยอดรายเวร ตรวจทาน และออกรายงาน ภาพสาธิตใช้ข้อมูลสมมติทั้งหมด
 
 [ดูภาพและรายละเอียดในพอร์ตโฟลิโอ](https://orange11em.github.io/#work) · [ที่มาของภาพระบบรายงาน](assets/inpatient-license.txt)
 
