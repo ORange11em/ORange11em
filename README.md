@@ -20,7 +20,7 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 
 **Premium Frontend** is the AI agent skill I used to design and test my portfolio. It covers web, mobile and desktop UI, with 48 adjustable demos and a glossary of 102 interaction terms.
 
-[Try the motion demo](https://orange11em.github.io/#premium-frontend) · [GitHub repository](https://github.com/ORange11em/premium-frontend) (access required)
+[Try the motion demo](https://orange11em.github.io/#premium-frontend) · [GitHub repository](https://github.com/ORange11em/premium-frontend)
 
 <p align="center">
   <a href="https://github.com/ORange11em/inpatient-report-showcase"><img width="32%" src="assets/inpatient.webp" alt="Inpatient Reporting — Healthcare web app"></a>
