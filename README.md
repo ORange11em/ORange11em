@@ -11,6 +11,17 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 
 ## Selected work
 
+<a href="https://ocsc-prep-studio.cloud.run">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ocsc-prep-studio-dark.png">
+    <img width="100%" src="assets/ocsc-prep-studio.png" alt="OCSC Prep Studio — Thai civil service exam prep web app">
+  </picture>
+</a>
+
+**OCSC Prep Studio** is a practice and readiness web app for Thailand’s civil service Part A exam (ก.พ. ภาค ก.). It pairs 115 questions and six Thai statutes with separate three-subject pass tracking, distractor-trap analysis and spaced-repetition drills.
+
+[Try the live app](https://ocsc-prep-studio.cloud.run) · [GitHub repository](https://github.com/ORange11em/ocsc-prep-studio)
+
 <a href="https://orange11em.github.io/#premium-frontend">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/premium-frontend-dark.png">
@@ -34,8 +45,9 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 [IT Ledger screenshots](https://orange11em.github.io/#it-ledger) show the running prototype with 12 fictional transactions.
 
 <details>
-<summary><strong>ภาษาไทย · รู้จักผลงานทั้งห้าชิ้น</strong></summary>
+<summary><strong>ภาษาไทย · รู้จักผลงานทั้งหกชิ้น</strong></summary>
 
+- [OCSC Prep Studio](https://ocsc-prep-studio.cloud.run) เว็บแอปฝึกข้อสอบ ก.พ. ภาค ก. 115 ข้อ ครบ 3 วิชาและกฎหมาย 6 ฉบับ แยกผลถูกจริงกับเสี่ยงเดา วิเคราะห์กับดักช้อยส์ และจัดคิวทวนซ้ำ 1 / 3 / 7 วัน [ดูโค้ดบน GitHub](https://github.com/ORange11em/ocsc-prep-studio)
 - [Premium Frontend](https://orange11em.github.io/#premium-frontend) สกิลสำหรับ AI ที่ฉันใช้ช่วยออกแบบและทดสอบเว็บพอร์ตนี้ มีตัวอย่างที่ปรับค่าได้ 48 แบบ พร้อมคำศัพท์ภาษาอังกฤษและคำอธิบายไทย
 - [IT Ledger](https://github.com/ORange11em/-Income-and-expenditure-system) ต้นแบบระบบบันทึกรายรับ–รายจ่ายของแผนก IT ดูกราฟแยกหมวดหมู่ ค้นหารายการ และส่งออก CSV ได้ [ดูภาพโปรแกรมจริงที่ใช้ข้อมูลสมมติ](https://orange11em.github.io/#it-ledger)
 - [HandVox](https://github.com/ORange11em/New-Hand-Sign-Translator-TH-) ต้นแบบรู้จำภาษามือไทย 17 ท่าผ่านเว็บแคม นำคำที่ได้มาแก้ไข เรียงเป็นประโยค และฟังเสียงอ่านได้
@@ -52,7 +64,7 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 | Area | Tools |
 | --- | --- |
 | Web interfaces | React, Next.js, JavaScript |
-| APIs and storage | FastAPI, PostgreSQL, Docker |
+| APIs and storage | FastAPI, PostgreSQL, Firebase, Cloud Run, Docker |
 | Computer vision | Python, MediaPipe, OpenCV |
 
 </details>
