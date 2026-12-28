@@ -68,3 +68,27 @@ I build software for Thai speakers and tools for designing bilingual interfaces.
 | Computer vision | Python, MediaPipe, OpenCV |
 
 </details>
+
+## Certificates & Awards
+
+<p align="center">
+  <a href="https://orange11em.github.io/#certificates"><img width="32%" src="assets/certificates/aucc-2026-yolov11m.webp" alt="Innovation Research Presentation Award (Good Level) — AUCC 2026"></a>
+  <a href="https://orange11em.github.io/#certificates"><img width="32%" src="assets/certificates/aipass-gemini-enterprise.webp" alt="TH Ai PASSPORT — AiPASS & Gemini Enterprise Qualification"></a>
+  <a href="https://orange11em.github.io/#certificates"><img width="32%" src="assets/certificates/thai-passport-ai-fundamentals.webp" alt="AI Fundamentals: Opening the World of AI to Life and Work (TH Ai PASSPORT)"></a>
+</p>
+
+- **Innovation Research Presentation Award (Good Level) — AUCC 2026** · Paper *"Applying YOLOv11m for Real-Time Rice Leaf Disease Detection"* (Article ID: I-INN-0003) at the 14th Asia Undergraduate Conference on Computing (Feb 4–6, 2026)
+- **TH Ai PASSPORT — AiPASS & Gemini Enterprise Qualification** · Office of the National Digital Economy and Society Commission (BDE) · Nov 6, 2026
+- **AI Fundamentals: Opening the World of AI to Life and Work (TH Ai PASSPORT)** · Office of the National Digital Economy and Society Commission (BDE) · Sep 6, 2026
+
+<details>
+<summary><strong>ภาษาไทย · เกียรติบัตรและใบประกาศนียบัตร</strong></summary>
+
+- **รางวัลการนำเสนอบทความวิจัยแบบนวัตกรรม ระดับดี (Good) — AUCC2026** · บทความเรื่อง *"การประยุกต์ใช้โมเดล YOLOv11m สำหรับการตรวจจับโรคในใบข้าวแบบเรียลไทม์"* (Article ID: I-INN-0003) ในการประชุมวิชาการระดับปริญญาตรีด้านคอมพิวเตอร์ภูมิภาคเอเชีย ครั้งที่ 14 ณ มหาวิทยาลัยราชภัฏรำไพพรรณี (4–6 กุมภาพันธ์ 2569)
+- **TH Ai PASSPORT — ผ่านการเรียนรู้ระบบ AiPASS พร้อมรับสิทธิ์ Gemini Enterprise** · สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ (BDE) · 6 พฤศจิกายน 2569
+- **พื้นฐาน AI: เปิดโลก AI สู่โอกาสใหม่ในชีวิตและงาน (TH Ai PASSPORT)** · สำนักงานคณะกรรมการดิจิทัลเพื่อเศรษฐกิจและสังคมแห่งชาติ (BDE) · 6 กันยายน 2569
+
+</details>
+
+[View full certificates & PDFs on portfolio](https://orange11em.github.io/#certificates) · [ดูใบประกาศและไฟล์ PDF บนพอร์ตโฟลิโอ](https://orange11em.github.io/#certificates)
+
